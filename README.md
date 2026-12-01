@@ -1,5 +1,13 @@
 # PNG-Dimension-Restorer 1.00
 
+本工具灵感来源于`AabyssZG/Deformed-Image-Restorer`，感谢开源！
+
+做题时发现有的题没法用`Deformed-Image-Restorer`直出，甚至`pngcheck`都没法发现错误，遂Vibe Coding了一个小工具，适用面可能有点窄，有什么改进建议都可以提！
+
+AI时代可能没多少人再去古法找工具了，就连这个工具本身也是没什么技术含量的AI直出。不过既然你找到这里了，就希望你用得开心。
+
+以下内容均为AI生成。
+
 用于检测并恢复 **IHDR 宽高被篡改，但 IDAT 像素流仍保留原始扫描行** 的 PNG。
 
 它与 `Deformed-Image-Restorer` 的侧重点不同：
