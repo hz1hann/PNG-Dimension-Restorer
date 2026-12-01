@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 工具实际输出：<原名>_restored.png / <原名>_restored_2.png
+*_restored.png
+*_restored_*.png
+# 旧命名，保留兼容
+*.restored.png
+*.restored_*.png
+# 本地测试图片与产物目录
+input*.png
+samples/
+restored/
+*.tmp
+*.log
+
+# 编辑器与系统
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
